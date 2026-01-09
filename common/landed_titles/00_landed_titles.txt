@@ -741,6 +741,17 @@ d_kabarism = {
 }
 
 #Zoroastrian Religious Heads
+e_morkia = {
+	color = { 0.86 0.47 0.47 }
+	definite_form = yes
+	ruler_uses_title_name = no
+	landless = yes
+	no_automatic_claims = yes
+	always_follows_primary_heir = yes
+	destroy_if_invalid_heir = yes
+	can_use_nomadic_naming = no
+	capital = c_baghdad
+}
 d_mazdayasna = {
 	color = { 180 120 40 }
 	definite_form = yes
