@@ -16905,6 +16905,8 @@
  d_kabarism:1 "Kuzarite High Priesthood"
  d_kabarism_adj:1 "Kuzarite"
  
+ e_morkia:0 "Morkia"
+ e_morkia_adj:0 "Morkian"
  d_mazdayasna:0 "The Magi"
  d_mazdayasna_adj:0 "Mazdayan"
  d_zurvanism:0 "Behafaridi High Priesthood"
