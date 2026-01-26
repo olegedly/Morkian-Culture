@@ -231,7 +231,6 @@
 			color = { 0.86 0.47 0.47 }
 			icon = custom_faith_benzhuism
 			religious_head = e_morkia
-			ReligiousHeadName = morketism_religious_head_title
 
 			holy_site = alexandria
 			holy_site = aksum
