@@ -1,4 +1,5 @@
-﻿##################################################
+﻿# Changes: Morkian culture can found capital of the Rus
+##################################################
 
 #	Fury of the Northmen Major Decisions List
 

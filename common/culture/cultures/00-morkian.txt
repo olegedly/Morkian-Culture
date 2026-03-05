@@ -10,20 +10,10 @@ morkian = {
 		tradition_mystical_ancestors
 		tradition_strong_kinship
         tradition_legalistic
+        tradition_castle_keepers
+        tradition_by_the_sword
     }
 
-	dlc_tradition = {
-		trait = tradition_tgp_fortified_strongholds
-		requires_dlc_flag = all_under_heaven
-		fallback = tradition_castle_keepers
-	}
-
-	dlc_tradition = {
-		trait = tradition_fp3_beacon_of_learning
-		requires_dlc_flag = legacy_of_persia
-		fallback = tradition_philosopher_culture
-	}
-	
 	dlc_tradition = {
 		trait = tradition_tgp_imperial_peace
 		requires_dlc_flag = all_under_heaven
@@ -36,16 +26,16 @@ morkian = {
 	}
 
 	dlc_tradition = {
-		trait = tradition_tgp_warrior_monks
-		requires_dlc_flag = all_under_heaven
-		fallback = tradition_warrior_monks
+		trait = tradition_fp1_northern_stories
+		requires_dlc_flag = the_northern_lords
+		fallback = tradition_runestones
 	}
 
 	name_list = name_list_russian
 
 	coa_gfx = { east_slavic_group_coa_gfx }
 	building_gfx = { western_building_gfx }
-	clothing_gfx = { indian_clothing_gfx mongol_clothing_gfx turkic_clothing_gfx }
+	clothing_gfx = { mongol_clothing_gfx turkic_clothing_gfx }
 	unit_gfx = { eastern_unit_gfx }
 	house_coa_frame = house_frame_02
 	house_coa_mask_offset = { 0.0 0.055 }
