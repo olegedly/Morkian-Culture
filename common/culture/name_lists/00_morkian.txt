@@ -1,0 +1,174 @@
+name_list_morkian = {
+	cadet_dynasty_names = {
+		"dynn_MorkianTelcontar"
+		"dynn_MorkianAlThor"
+		"dynn_MorkianCauthon"
+		"dynn_MorkianAybara"
+		"dynn_MorkianMandragoran"
+		"dynn_MorkianDamodred"
+		"dynn_MorkianTrakand"
+		"dynn_MorkianSanche"
+		"dynn_MorkianMerrilin"
+		"dynn_MorkianBashere"
+		"dynn_MorkianAblar"
+		"dynn_MorkianFarshaw"
+		"dynn_MorkianHawkwing"
+		"dynn_MorkianTaim"
+		"dynn_MorkianDomon"
+		"dynn_MorkianCharin"
+		"dynn_MorkianMachera"
+		"dynn_MorkianJagad"
+		"dynn_MorkianBryne"
+		"dynn_MorkianIturalde"
+		"dynn_MorkianNiall"
+		"dynn_MorkianSeptim"
+		"dynn_MorkianMede"
+		"dynn_MorkianHlaalu"
+		"dynn_MorkianIndoril"
+		"dynn_MorkianTelvanni"
+		"dynn_MorkianRedoran"
+		"dynn_MorkianDres"
+		"dynn_MorkianStormcloak"
+		"dynn_MorkianBlackBriar"
+		"dynn_MorkianGrayMane"
+		"dynn_MorkianBattleBorn"
+		"dynn_MorkianSilverBlood"
+		"dynn_MorkianShatterShield"
+		"dynn_MorkianSnowShod"
+		"dynn_MorkianDirenni"
+		"dynn_MorkianTharn"
+		"dynn_MorkianCamoran"
+		"dynn_MorkianFyr"
+		"dynn_MorkianMotierre"
+		"dynn_MorkianAretino"
+		"dynn_MorkianAtreides"
+		"dynn_MorkianHarkonnen"
+		"dynn_MorkianCorrino"
+		"dynn_MorkianFenring"
+		"dynn_MorkianEcaz"
+		"dynn_MorkianMoritani"
+		"dynn_MorkianRichese"
+		"dynn_MorkianVernius"
+		"dynn_MorkianHawat"
+		"dynn_MorkianHalleck"
+		"dynn_MorkianIdaho"
+		"dynn_MorkianKynes"
+		"dynn_MorkianYueh"
+		"dynn_MorkianTeg"
+		"dynn_MorkianRabban"
+		"dynn_MorkianOdrade"
+		"dynn_MorkianMohiam"
+		"dynn_MorkianKarnstein"
+		"dynn_MorkianRuthven"
+		"dynn_MorkianVarney"
+	}
+
+	dynasty_names = {
+		"dynn_MorkianTelcontar"
+		"dynn_MorkianAlThor"
+		"dynn_MorkianCauthon"
+		"dynn_MorkianAybara"
+		"dynn_MorkianMandragoran"
+		"dynn_MorkianDamodred"
+		"dynn_MorkianTrakand"
+		"dynn_MorkianSanche"
+		"dynn_MorkianMerrilin"
+		"dynn_MorkianBashere"
+		"dynn_MorkianAblar"
+		"dynn_MorkianFarshaw"
+		"dynn_MorkianHawkwing"
+		"dynn_MorkianTaim"
+		"dynn_MorkianDomon"
+		"dynn_MorkianCharin"
+		"dynn_MorkianMachera"
+		"dynn_MorkianJagad"
+		"dynn_MorkianBryne"
+		"dynn_MorkianIturalde"
+		"dynn_MorkianNiall"
+		"dynn_MorkianSeptim"
+		"dynn_MorkianMede"
+		"dynn_MorkianHlaalu"
+		"dynn_MorkianIndoril"
+		"dynn_MorkianTelvanni"
+		"dynn_MorkianRedoran"
+		"dynn_MorkianDres"
+		"dynn_MorkianStormcloak"
+		"dynn_MorkianBlackBriar"
+		"dynn_MorkianGrayMane"
+		"dynn_MorkianBattleBorn"
+		"dynn_MorkianSilverBlood"
+		"dynn_MorkianShatterShield"
+		"dynn_MorkianSnowShod"
+		"dynn_MorkianDirenni"
+		"dynn_MorkianTharn"
+		"dynn_MorkianCamoran"
+		"dynn_MorkianFyr"
+		"dynn_MorkianMotierre"
+		"dynn_MorkianAretino"
+		"dynn_MorkianAtreides"
+		"dynn_MorkianHarkonnen"
+		"dynn_MorkianCorrino"
+		"dynn_MorkianFenring"
+		"dynn_MorkianEcaz"
+		"dynn_MorkianMoritani"
+		"dynn_MorkianRichese"
+		"dynn_MorkianVernius"
+		"dynn_MorkianHawat"
+		"dynn_MorkianHalleck"
+		"dynn_MorkianIdaho"
+		"dynn_MorkianKynes"
+		"dynn_MorkianYueh"
+		"dynn_MorkianTeg"
+		"dynn_MorkianRabban"
+		"dynn_MorkianOdrade"
+		"dynn_MorkianMohiam"
+		"dynn_MorkianKarnstein"
+		"dynn_MorkianRuthven"
+		"dynn_MorkianVarney"
+	}
+
+	male_names = {
+		# Tolkien: The Silmarillion and The Lord of the Rings (no hobbits or dwarves)
+		Finwë Fëanor Fingolfin Finarfin Fingon Turgon Finrod Maedhros Maglor Celegorm Caranthir Curufin Celebrimbor
+		Gil-galad Thingol Beren Tuor Túrin Huor Húrin Eärendil Elrond Elros Maeglin Eöl Hador Bëor Barahir Elendil
+		Isildur Anárion Elessar Manwë Ulmo Aulë Oromë Tulkas Mandos Melkor Aragorn Legolas Théoden Éomer Théodred
+		Boromir Faramir Denethor Elladan Elrohir Celeborn Thranduil Bard Gandalf Saruman Radagast Sauron Grima Eorl
+		Imrahil Halbarad
+		# Wheel of Time
+		Matrim Thomdril Tamlin Loial Logain Mazrim Rhuarc Bael Couladin Galad Gawyn Androl Talmanes Noal Bayle Padan
+		Ishamael Demandred Rahvin Sammael Asmodean Aginor Balthamel Moridin Lews Juilin Davram Agelmar Rodel Pedron
+		# Gothic 1 and Gothic II
+		Xardas Gorn Milten Lares Saturas Cronos Merdarion Myxir Nefarius Riordian Yberion Kalom Angar Corristo Damarok
+		Torrez Thorus Mordrag Bloodwyn Ur-Shak Tarrok Asghan Cavalorn Pyrokar Serpentes Ulthar Parlan Daron Talamon
+		Vatras Torlof Orik Gestath Gorax Fario Fortuno Kardif Salandril Rengaru Bulco Bilgot Innos Beliar Adanos
+		Rhobar
+		# Dune
+		Leto Shaddam Thufir Stilgar Jamis Liet Pardot Esmar Otheym Faradn Rhombur Glossu Feyd Rautha Abulurd Hasimir
+		Muaddib Usul Hayt Bijaz Scytale
+		# The Elder Scrolls
+		Tiber Talos Pelinal Reman Jauffre Baurus Divayth Vivec Sotha Nerevar Dagoth Mannimarco Harkon Miraak Ulfric
+		Torygg Balgruuf Galmar Esbern Arngeir Paarthurnax Alduin Ancano Savos Tolfdir Ralof Hadvar Erandur Kharjo
+		Teldryn Razum
+		# Vampire fiction
+		Dracula Orlok Alucard Lestat Enkil Khayman Vorador Melchiah Zephon Rahab Dumah Turel Dettlaff Varney Ruthven
+		Morbius
+	}
+
+	female_names = {
+		# Tolkien: The Silmarillion and The Lord of the Rings (no hobbits or dwarves)
+		Lúthien Galadriel Aredhel Idril Elwing Nimloth Morwen Rían Haleth Emeldir Andreth Aerin Nienor Finduilas
+		Nerdanel Míriel Indis Anairë Eärwen Elenwë Lalaith Arwen Éowyn Ioreth Goldberry Varda Yavanna Nienna
+		# Wheel of Time
+		Moiraine Nynaeve Egwene Elayne Aviendha Lanfear Graendal Moghedien Semirhage Mesaana Elaida Siuan Verin
+		Cadsuane Tuon Selucia Berelain Faile Morgase Tenobia Alliandre Amys Bair Sorilea Adeleas Vandene Anaiya
+		# Gothic 1 and Gothic II
+		Velaya Seraphia Syra
+		# Dune
+		Chani Alia Irulan Ghanima Siona Murbella Darwi Sheeana Bellonda Taraza Wensicia Anirul Harah Shishakli Ramallo
+		# The Elder Scrolls
+		Almalexia Barenziah Katariah Potema Serana Aela Mjoll Karliah Ysolda Irileth Elenwen Ayrenn Khamira
+		# Vampire fiction
+		Carmilla Mircalla Mekare Maharet Sypha Shanoa Seras Integra
+	}
+
+}
